@@ -19,3 +19,6 @@ ErrorDocument 404 /404.html
 # Ocultar archivos internos de Git y del repositorio
 RedirectMatch 404 /\.git
 RedirectMatch 404 /README\.md$
+
+# Las antiguas páginas de servicios ahora están en la home
+RedirectMatch 301 ^/servicios(/.*)?$ /
