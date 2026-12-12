@@ -10,14 +10,20 @@ Sitio estático (HTML + CSS, sin compilación) con:
 
 Entorno de prueba: **hq.tmestudio.wiz.com.ar**
 
-## Publicar en cPanel
+## Publicar en cPanel (con Git)
 
-1. En cPanel, entrá a **Dominios** (o **Subdominios**) y creá `hq.tmestudio.wiz.com.ar`. Anotá la carpeta raíz que te asigna (por ejemplo `public_html/hq`).
-2. Si el DNS de `wiz.com.ar` no lo maneja ese mismo hosting, creá en el proveedor de DNS un registro **A** `hq.tmestudio` apuntando a la IP del servidor de cPanel.
-3. Subí **todo el contenido** de este repositorio (incluido `.htaccess`) a esa carpeta raíz, con el Administrador de archivos o por FTP. `index.html` tiene que quedar directo en la raíz.
-4. En cPanel, activá el certificado SSL para el subdominio (**SSL/TLS Status** → *Run AutoSSL*).
+El repo se clona en una carpeta privada y `.cpanel.yml` copia el sitio a la carpeta del subdominio.
 
-Opcional: con **Git Version Control** de cPanel podés clonar este repo y actualizar el sitio con un "pull" en cada cambio.
+**Primera vez**
+1. cPanel → **Git Version Control** → **Crear** → activar *Clonar un repositorio*.
+2. URL: `https://github.com/diegomarquez1979-wq/tmestudio.wiz.com.ar.git`
+3. Ruta del repositorio: `repositories/tm-estudio-web` (fuera de `public_html`).
+4. Crear. Después: **Administrar** → **Extraer o implementar** → **Implementar confirmación HEAD**.
+
+**Cada actualización**
+Administrar → Extraer o implementar → **Actualizar desde remoto** y luego **Implementar confirmación HEAD**.
+
+La carpeta de destino está definida en `.cpanel.yml`. Al pasar al dominio definitivo, cambiar ahí `DEPLOYPATH`.
 
 ## Datos pendientes de completar
 

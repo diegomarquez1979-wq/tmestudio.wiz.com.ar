@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/tmestudi/public_html/hq.tmestudio.wiz.com.ar/
+    - /bin/cp -R index.html 404.html robots.txt .htaccess assets servicios societa acceso $DEPLOYPATH
