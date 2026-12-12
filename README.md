@@ -32,7 +32,7 @@ Buscá estos textos en los archivos y reemplazalos:
 El sitio está marcado para que Google **no** lo indexe mientras está en prueba. Al mudarlo:
 
 1. En `robots.txt`, reemplazá `Disallow: /` por `Allow: /`.
-2. En `.htaccess`, borrá la línea `Header set X-Robots-Tag "noindex, nofollow"`.
+2. En `.htaccess`, borrá el bloque `<IfModule mod_headers.c>` con `X-Robots-Tag`.
 3. En todos los `.html`, borrá la línea `<meta name="robots" content="noindex, nofollow">`.
 
 ## Tasas oficiales (Societa)

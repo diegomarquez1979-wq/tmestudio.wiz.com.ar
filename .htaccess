@@ -1,13 +1,11 @@
-# Forzar HTTPS
-RewriteEngine On
-RewriteCond %{HTTPS} off
-RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
-
-# Página de error
+# Página principal y página de error
+DirectoryIndex index.html
 ErrorDocument 404 /404.html
 
 # Mientras está en preparación: pedir a los buscadores que no indexen
-Header set X-Robots-Tag "noindex, nofollow"
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>
 
 # Cache de recursos estáticos
 <IfModule mod_expires.c>
@@ -15,3 +13,5 @@ Header set X-Robots-Tag "noindex, nofollow"
   ExpiresByType text/css "access plus 7 days"
   ExpiresByType image/svg+xml "access plus 30 days"
 </IfModule>
+
+# La redirección a HTTPS se activa desde cPanel: Dominios → "Forzar redireccionamiento HTTPS".
