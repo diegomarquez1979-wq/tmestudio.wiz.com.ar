@@ -223,3 +223,25 @@ a.route:hover { border-color: var(--blue); color: var(--text); }
 .foot a:hover { color: #8DB6E4; }
 @media (max-width: 860px) { .foot-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .foot-grid { grid-template-columns: 1fr; } }
+
+/* ---- Grilla de servicios con tarjeta destacada ---- */
+.grid-services { display: grid; gap: 20px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.grid-services .span-2 { grid-column: span 2; }
+.grid-services .span-3 { grid-column: span 3; }
+.tax-groups { display: grid; gap: 18px 28px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 4px; }
+.tax-group h4 { margin: 0 0 10px; font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue-text); }
+.chips-tax { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips-tax span { background: var(--light-2); color: var(--navy); font-size: 14px; font-weight: 600; padding: 7px 12px; border-radius: 999px; }
+.chips-tax small { display: block; width: 100%; font-size: 13px; color: var(--muted); margin-top: 2px; }
+.card-dash { background: var(--navy); color: #fff; border-color: var(--navy); min-height: 0; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 20px 28px; }
+.card-dash .card-icon { background: #24406A; }
+.card-dash .card-text { color: var(--on-dark); }
+.card-dash .card-link { margin-top: 0; margin-left: auto; color: #fff; }
+a.card-dash:hover { color: #fff; border-color: var(--blue); }
+@media (max-width: 900px) {
+  .grid-services { grid-template-columns: 1fr; }
+  .grid-services .span-2, .grid-services .span-3 { grid-column: auto; }
+  .tax-groups { grid-template-columns: 1fr; }
+  .card-dash .card-link { margin-left: 0; }
+}
+.card-dash .card-icon svg { stroke: #FFFFFF; }
