@@ -246,3 +246,12 @@ a.card-dash:hover { color: #fff; border-color: var(--blue); }
 }
 .card-dash .card-icon svg { stroke: #FFFFFF; }
 .card-text strong { color: var(--navy); font-weight: 700; }
+
+/* ---- Servicios: 3 arriba, 2 abajo a lo ancho ---- */
+.grid-svc { display: grid; gap: 20px; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.grid-svc > * { grid-column: span 2; }
+.grid-svc > .half { grid-column: span 3; }
+@media (max-width: 900px) {
+  .grid-svc { grid-template-columns: 1fr; }
+  .grid-svc > *, .grid-svc > .half { grid-column: auto; }
+}
