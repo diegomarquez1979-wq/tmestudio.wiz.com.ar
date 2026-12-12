@@ -24,11 +24,32 @@
 </div>
 </header>
 <main id="contenido">
-<section class="bg-light" style="padding:96px 0">
-<div class="wrap stack" style="gap:22px; align-items:flex-start">
-<h1 style="font-size:clamp(40px,6.5vw,64px); max-width:960px">Contabilidad e impuestos para pymes y emprendedores.</h1>
+<section class="bg-light" style="padding:88px 0">
+<div class="wrap hero-grid">
+<div class="stack" style="gap:22px; align-items:flex-start">
+<h1 style="font-size:clamp(40px,6.5vw,64px)">Tus impuestos al día, sin sorpresas.</h1>
 <p class="lead">Llevamos tus números al día para que vos te ocupes de tu negocio. Todo online y por WhatsApp.</p>
-<a class="btn btn-dark" style="margin-top:6px" href="https://wa.me/549XXXXXXXXXX?text=Hola%2C%20quiero%20hacer%20una%20consulta%20al%20estudio.">Consultar por WhatsApp</a>
+<a class="btn btn-dark" style="margin-top:6px" href="#servicios">Ver servicios</a>
+</div>
+<form class="wa-form" id="wa-form" action="https://wa.me/549XXXXXXXXXX" method="get" target="_blank" rel="noopener">
+<h2>Escribinos</h2>
+<p>Completá y seguimos la charla por WhatsApp.</p>
+<label>Nombre<input name="nombre" type="text" autocomplete="name" required></label>
+<label>¿Qué necesitás?
+<select name="servicio">
+<option>Impuestos</option>
+<option>Contabilidad y balances</option>
+<option>Sueldos</option>
+<option>Crear una sociedad</option>
+<option>Asesoramiento</option>
+<option>Otro</option>
+</select>
+</label>
+<label>Mensaje (opcional)<textarea name="mensaje" rows="3"></textarea></label>
+<input type="hidden" name="text" value="Hola, quiero hacer una consulta al estudio.">
+<button type="submit"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg> Enviar por WhatsApp</button>
+<small>Se abre WhatsApp con tu mensaje listo para enviar.</small>
+</form>
 </div>
 </section>
 
@@ -93,5 +114,14 @@
 </div>
 </footer>
 <a class="wa-float" href="https://wa.me/549XXXXXXXXXX?text=Hola%2C%20quiero%20hacer%20una%20consulta%20al%20estudio." aria-label="Escribinos por WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg></a>
+<script>
+document.getElementById("wa-form").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var f = e.target;
+  var texto = "Hola, soy " + f.nombre.value.trim() + ". Quiero consultar por " + f.servicio.value + ".";
+  if (f.mensaje.value.trim()) texto += " " + f.mensaje.value.trim();
+  window.open(f.action + "?text=" + encodeURIComponent(texto), "_blank", "noopener");
+});
+</script>
 </body>
 </html>

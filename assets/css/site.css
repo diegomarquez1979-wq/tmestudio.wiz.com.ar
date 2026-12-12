@@ -198,3 +198,15 @@ a.route:hover { border-color: var(--blue); color: var(--text); }
 .wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 20; width: 58px; height: 58px; border-radius: 999px; background: #1F9D55; color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 24px rgba(0,0,0,.2); }
 .wa-float:hover { color: #fff; background: #198549; }
 .pcard-link { text-decoration: none; }
+
+/* ---- Formulario a WhatsApp ---- */
+.wa-form { flex: 1 1 340px; min-width: 0; background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 16px 40px rgba(20,41,74,.08); }
+.wa-form h2 { font-size: 22px; letter-spacing: -0.01em; }
+.wa-form p { font-size: 14.5px; color: var(--muted); margin-top: -6px; }
+.wa-form label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; }
+.wa-form input, .wa-form select, .wa-form textarea { font: inherit; font-weight: 400; font-size: 16px; color: var(--text); padding: 12px 14px; border: 1.5px solid #C9D3E0; border-radius: 10px; background: #fff; min-height: 48px; width: 100%; }
+.wa-form textarea { min-height: 84px; resize: vertical; }
+.wa-form input:focus, .wa-form select:focus, .wa-form textarea:focus { border-color: var(--blue); outline: none; box-shadow: 0 0 0 3px rgba(59,123,196,.2); }
+.wa-form button { font: inherit; font-weight: 700; font-size: 16px; min-height: 52px; border: 0; border-radius: 10px; background: #1F9D55; color: #fff; display: inline-flex; align-items: center; justify-content: center; gap: 10px; cursor: pointer; }
+.wa-form button:hover { background: #198549; }
+.wa-form small { font-size: 12.5px; color: var(--muted); text-align: center; }
