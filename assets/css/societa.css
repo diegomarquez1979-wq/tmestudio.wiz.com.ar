@@ -1,0 +1,82 @@
+/* Societa – estilos propios sobre site.css */
+.soc-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.soc-brand-name { display: flex; flex-direction: column; gap: 3px; }
+.soc-brand-name strong { font-family: "Space Grotesk", Inter, sans-serif; font-weight: 700; font-size: 26px; line-height: 1; letter-spacing: -0.03em; color: var(--navy); }
+.soc-brand-name span { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; color: var(--muted); }
+.soc .btn { border-radius: 999px; }
+.soc h1, .soc h2 { font-family: "Space Grotesk", Inter, sans-serif; letter-spacing: -0.03em; }
+
+.soc-hero { background: var(--light-2); }
+.soc-hero .wrap { display: flex; flex-wrap: wrap; gap: 56px; align-items: center; padding-top: 80px; padding-bottom: 80px; }
+.soc-hero-text { flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 26px; }
+.soc-hero h1 { font-size: clamp(44px, 7vw, 76px); line-height: 0.98; }
+.pill { align-self: flex-start; font-size: 14px; font-weight: 700; background: #fff; border: 1px solid var(--line); padding: 8px 14px; border-radius: 999px; }
+
+.chat { flex: 1 1 380px; min-width: 0; background: #fff; border-radius: 28px; border: 1px solid var(--line); box-shadow: 0 20px 48px rgba(20,41,74,.12); overflow: hidden; }
+.chat-head { display: flex; align-items: center; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--line-soft); }
+.chat-avatar { width: 40px; height: 40px; border-radius: 999px; background: var(--navy); display: flex; align-items: center; justify-content: center; }
+.chat-head strong { display: block; font-size: 16px; }
+.chat-head small { font-size: 13px; color: var(--muted); }
+.chat-body { padding: 22px 20px; display: flex; flex-direction: column; gap: 12px; background: #FAFBFD; font-size: 15px; line-height: 1.45; }
+.msg { max-width: 82%; padding: 12px 16px; }
+.msg.me { align-self: flex-end; background: var(--navy); color: #fff; border-radius: 18px 18px 4px 18px; }
+.msg.them { align-self: flex-start; background: #fff; border: 1px solid var(--line-soft); border-radius: 18px 18px 18px 4px; }
+.msg.ok { align-self: flex-end; background: var(--coral); color: var(--navy); font-weight: 700; border-radius: 18px 18px 4px 18px; }
+
+.perks { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.perks strong { display: block; font-family: "Space Grotesk", Inter, sans-serif; font-size: 22px; margin-bottom: 6px; }
+.perks span { font-size: 15px; line-height: 1.55; color: var(--muted); }
+
+.backing { background: var(--light-2); border-radius: 32px; padding: 56px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
+.backing-main { flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.backing-logo { display: flex; align-items: center; gap: 20px; }
+.backing-logo strong { display: block; font-family: Inter, sans-serif; font-weight: 800; font-size: 40px; line-height: 1; letter-spacing: -0.02em; }
+.backing-logo span { font-size: 14px; font-weight: 600; letter-spacing: 0.22em; color: var(--blue-text); }
+.backing-list { flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.backing-list div { background: #fff; border-radius: 18px; padding: 20px 22px; }
+.backing-list strong { display: block; font-size: 17px; }
+.backing-list span { font-size: 15px; line-height: 1.5; color: var(--muted); }
+
+.plans { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
+.plan { background: #1D3558; border: 1px solid #2A4268; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 16px; color: #fff; }
+.plan h3 { font-size: 26px; font-family: "Space Grotesk", Inter, sans-serif; }
+.plan p { color: var(--on-dark); font-size: 15px; }
+.plan ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.5; }
+.plan .btn { margin-top: auto; justify-content: center; }
+.plan.featured { background: #fff; color: var(--navy); border-color: #fff; }
+.plan.featured p { color: var(--muted); }
+.plan-tag { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; background: var(--coral); color: var(--navy); padding: 6px 10px; border-radius: 999px; }
+.plan-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+
+.which { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.which div { background: var(--light-2); border-radius: 24px; padding: 32px; }
+.which strong { display: block; font-family: "Space Grotesk", Inter, sans-serif; font-size: 44px; margin-bottom: 8px; }
+.which span { font-size: 17px; line-height: 1.5; }
+
+.table-box { overflow-x: auto; border: 1px solid var(--line); border-radius: 18px; background: #fff; }
+table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 16px; }
+th, td { padding: 16px 22px; text-align: left; border-top: 1px solid var(--line-soft); }
+thead th { background: var(--navy); color: #fff; border-top: 0; }
+tbody tr:nth-child(even) { background: #FAFBFD; }
+.note { font-size: 14px; color: var(--muted); }
+
+.list { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.list a { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 4px; border-bottom: 1px solid var(--line); font-size: 18px; font-weight: 600; text-decoration: none; }
+.split { display: flex; flex-wrap: wrap; gap: 48px; }
+.split > :first-child { flex: 1 1 340px; min-width: 0; }
+.split > :last-child { flex: 999 1 560px; min-width: 0; }
+
+.pros { border: 2px solid var(--navy); border-radius: 28px; padding: 44px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between; }
+
+.faq { border-top: 1px solid var(--line); }
+.faq details { border-bottom: 1px solid var(--line); padding: 22px 4px; }
+.faq summary { font-size: 18px; font-weight: 600; cursor: pointer; }
+.faq p { margin-top: 12px; font-size: 16px; line-height: 1.6; color: var(--muted); }
+
+.final { background: var(--coral); border-radius: 32px; padding: 72px 48px; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center; }
+.final h2 { font-size: clamp(36px, 5vw, 60px); line-height: 1; }
+
+@media (max-width: 640px) {
+  .backing, .pros { padding: 32px 24px; }
+  .final { padding: 48px 24px; }
+}

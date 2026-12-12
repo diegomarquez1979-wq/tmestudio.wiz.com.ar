@@ -1,0 +1,6 @@
+# Sitio en preparación (hq.tmestudio.wiz.com.ar): no indexar.
+# Al pasar al dominio definitivo, reemplazar por:
+#   User-agent: *
+#   Allow: /
+User-agent: *
+Disallow: /
