@@ -15,3 +15,7 @@ ErrorDocument 404 /404.html
 </IfModule>
 
 # La redirección a HTTPS se activa desde cPanel: Dominios → "Forzar redireccionamiento HTTPS".
+
+# Ocultar archivos internos de Git y del repositorio
+RedirectMatch 404 /\.git
+RedirectMatch 404 /README\.md$
