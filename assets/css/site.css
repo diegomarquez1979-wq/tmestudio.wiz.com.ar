@@ -210,3 +210,16 @@ a.route:hover { border-color: var(--blue); color: var(--text); }
 .wa-form button { font: inherit; font-weight: 700; font-size: 16px; min-height: 52px; border: 0; border-radius: 10px; background: #1F9D55; color: #fff; display: inline-flex; align-items: center; justify-content: center; gap: 10px; cursor: pointer; }
 .wa-form button:hover { background: #198549; }
 .wa-form small { font-size: 12.5px; color: var(--muted); text-align: center; }
+
+/* ---- Footer con datos de oficina ---- */
+.foot { background: var(--navy); color: var(--on-dark); }
+.foot-grid { display: grid; gap: 32px; grid-template-columns: 1.4fr repeat(3, 1fr); padding-top: 56px; padding-bottom: 48px; }
+.foot-brand { display: flex; align-items: center; gap: 14px; }
+.foot-brand strong { display: block; color: #fff; font-weight: 800; font-size: 21px; line-height: 1; letter-spacing: -0.02em; }
+.foot-brand span { display: block; font-size: 10px; font-weight: 600; letter-spacing: 0.22em; color: #8DB6E4; margin-top: 4px; }
+.foot h3 { color: #fff; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 12px; }
+.foot p, .foot address { font-style: normal; font-size: 15px; line-height: 1.7; }
+.foot a { color: #fff; text-decoration: none; }
+.foot a:hover { color: #8DB6E4; }
+@media (max-width: 860px) { .foot-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .foot-grid { grid-template-columns: 1fr; } }
