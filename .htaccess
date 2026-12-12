@@ -29,3 +29,6 @@ RedirectMatch 301 ^/servicios(/.*)?$ /
     Header set Cache-Control "no-cache, must-revalidate"
   </FilesMatch>
 </IfModule>
+
+# El acceso de clientes es el TM Dashboard
+RedirectMatch 302 ^/acceso(/.*)?$ https://tmestudio.wiz.com.ar/
