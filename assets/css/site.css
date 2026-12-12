@@ -245,3 +245,4 @@ a.card-dash:hover { color: #fff; border-color: var(--blue); }
   .card-dash .card-link { margin-left: 0; }
 }
 .card-dash .card-icon svg { stroke: #FFFFFF; }
+.card-text strong { color: var(--navy); font-weight: 700; }
