@@ -110,3 +110,58 @@ a.card:hover { border-color: var(--blue); transform: translateY(-2px); box-shado
   .card { min-height: 0; padding: 26px; }
   .nav { gap: 8px 18px; }
 }
+
+/* ---- Servicios por perfil ---- */
+.services-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 48px; }
+.services-head .lead { font-size: 16px; max-width: 340px; }
+.eyebrow-blue { font-size: 12px; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase; color: var(--blue-text); }
+.grid-4 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.pcard { border: 1px solid var(--line); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: var(--text); background: #fff; transition: border-color .15s, transform .15s, box-shadow .15s; }
+a.pcard:hover { border-color: var(--blue); transform: translateY(-2px); box-shadow: 0 12px 28px rgba(20,41,74,.08); color: var(--text); }
+.tile { width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 22px; letter-spacing: -0.02em; flex: 0 0 auto; }
+.tile svg { width: 24px; height: 24px; }
+.t-blue { background: #E6EFFA; color: #2F6AAE; }
+.t-teal { background: #E0F3F0; color: #0F766E; }
+.t-violet { background: #EEEAFB; color: #5B45B0; }
+.t-orange { background: #FDEBDD; color: #B45309; }
+.t-green { background: #E3F4E8; color: #15803D; }
+.t-red { background: #FDE7E7; color: #B91C1C; }
+.t-navy { background: #E8ECF3; color: #14294A; }
+.pcard-title { font-size: 19px; font-weight: 800; line-height: 1.2; letter-spacing: -0.01em; margin-top: 8px; }
+.pcard-text { font-size: 14.5px; line-height: 1.6; color: var(--muted); }
+.pcard-link { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line-soft); font-size: 15px; font-weight: 700; color: var(--blue-text); }
+.wide-row { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); margin-top: 16px; }
+.wcard { border-radius: 18px; padding: 24px 28px; display: flex; align-items: center; gap: 20px; text-decoration: none; }
+.wcard strong { display: block; font-size: 19px; }
+.wcard span { font-size: 14.5px; line-height: 1.5; }
+.wcard .arrow { margin-left: auto; font-size: 22px; font-weight: 700; }
+.wcard-soc { background: var(--light-2); color: var(--navy); }
+.wcard-soc span { color: var(--muted); }
+.wcard-dash { background: var(--navy); color: #fff; }
+.wcard-dash span { color: var(--on-dark); }
+a.wcard:hover { filter: brightness(0.97); }
+a.wcard-dash:hover { color: #fff; filter: brightness(1.15); }
+
+/* ---- Detalle por perfil ---- */
+.crumbs { font-size: 14px; color: var(--muted); }
+.crumbs a { color: var(--blue-text); text-decoration: none; font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 6px; font-size: 14.5px; color: var(--muted); }
+.chips span { display: inline-flex; align-items: center; gap: 8px; }
+.chips svg { flex: 0 0 auto; }
+.routes { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.route { border: 1px solid var(--line); border-radius: 18px; padding: 24px; text-decoration: none; color: var(--text); display: flex; flex-direction: column; gap: 6px; background: #fff; }
+.route strong { font-size: 18px; }
+.route span { font-size: 15px; line-height: 1.55; color: var(--muted); }
+.route em { margin-top: 10px; font-style: normal; font-weight: 700; font-size: 15px; color: var(--blue-text); }
+a.route:hover { border-color: var(--blue); color: var(--text); }
+.big-items { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.big-item { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+.big-item .tile { width: 44px; height: 44px; border-radius: 12px; }
+.big-item .tile svg { width: 22px; height: 22px; }
+.big-item strong { font-size: 18px; line-height: 1.25; }
+.big-item span { font-size: 15px; line-height: 1.6; color: var(--muted); }
+.quote { background: var(--navy); color: #fff; border-radius: 24px; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center; justify-content: space-between; }
+.quote h2 { font-size: 30px; }
+.quote p { color: var(--on-dark); font-size: 16px; line-height: 1.6; margin-top: 8px; max-width: 560px; }
+.quote .actions { margin-top: 0; }
+.disclaimer { font-size: 13.5px; color: var(--muted); border-top: 1px solid var(--line-soft); padding-top: 18px; }
