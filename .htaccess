@@ -10,8 +10,8 @@ ErrorDocument 404 /404.html
 # Cache de recursos estáticos
 <IfModule mod_expires.c>
   ExpiresActive On
-  ExpiresByType text/css "access plus 7 days"
-  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType text/css "access plus 1 hour"
+  ExpiresByType image/svg+xml "access plus 1 day"
 </IfModule>
 
 # La redirección a HTTPS se activa desde cPanel: Dominios → "Forzar redireccionamiento HTTPS".
@@ -22,3 +22,10 @@ RedirectMatch 404 /README\.md$
 
 # Las antiguas páginas de servicios ahora están en la home
 RedirectMatch 301 ^/servicios(/.*)?$ /
+
+# Las páginas HTML siempre se revalidan, para ver cada versión nueva
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+</IfModule>
