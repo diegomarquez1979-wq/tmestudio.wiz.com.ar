@@ -270,3 +270,24 @@ a.card-dash:hover { color: #fff; border-color: var(--blue); }
 .hero-form h2 { scroll-margin-top: 90px; }
 .join-cta { flex: 1 1 260px; display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
 .join-cta .btn { justify-content: center; }
+
+/* ---- Encabezado con menú (fijo arriba; en celular, desplegable) ---- */
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.97); backdrop-filter: saturate(1.4) blur(6px); }
+.site-header .wrap { flex-wrap: nowrap; padding-top: 14px; padding-bottom: 14px; }
+.menu { display: flex; align-items: center; gap: 26px; }
+.menu a { color: var(--navy); font-weight: 600; font-size: 15px; text-decoration: none; }
+.menu a:not(.btn):hover { color: var(--blue-text); }
+.menu-btn { display: none; background: none; border: 1px solid var(--line); border-radius: 10px; width: 46px; height: 46px; align-items: center; justify-content: center; color: var(--navy); cursor: pointer; }
+.menu-btn .i-cerrar { display: none; }
+.menu-btn[aria-expanded="true"] .i-abrir { display: none; }
+.menu-btn[aria-expanded="true"] .i-cerrar { display: inline; }
+[id] { scroll-margin-top: 90px; }
+@media (max-width: 900px) {
+  .menu-btn { display: inline-flex; }
+  .menu { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; align-items: stretch; gap: 0;
+          background: #fff; border-bottom: 1px solid var(--line); box-shadow: 0 14px 30px rgba(20,41,74,.12); padding: 6px 20px 18px; }
+  .menu a:not(.btn) { padding: 15px 4px; font-size: 17px; border-bottom: 1px solid var(--line-soft); }
+  .menu .btn { margin-top: 14px; justify-content: center; padding: 13px 18px; font-size: 16px; }
+  .menu-abierto .menu { display: flex; }
+  .site-header .wrap { position: relative; }
+}
