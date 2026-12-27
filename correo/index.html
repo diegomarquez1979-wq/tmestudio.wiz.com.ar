@@ -11,12 +11,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css?v=202612271130">
 <style>
-  .guia { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:24px; }
+  .guia { display:grid; grid-template-columns:1fr; gap:24px; max-width:880px; }
+  .guia + .tip { max-width:880px; }
   .guia .card { min-height:0; gap:10px; }
   .guia h2 { font-size:24px; display:flex; align-items:center; gap:10px; }
   .guia h3 { font-size:15px; font-weight:700; margin:14px 0 2px; color:var(--blue-text); text-transform:uppercase; letter-spacing:.06em; }
   .guia ol { margin:0; padding-left:22px; display:flex; flex-direction:column; gap:8px; font-size:16px; line-height:1.5; }
   .guia code, .mail { background:#eef3f9; border:1px solid #d6e1ee; border-radius:6px; padding:1px 7px; font-size:15px; white-space:nowrap; }
+  .shot { display:block; width:auto; max-width:100%; height:auto; margin:10px 0 4px; border:1px solid var(--line); border-radius:10px; box-shadow:0 6px 18px rgba(20,41,74,.08); }
   .tip { background:#f5f8fb; border:1px solid var(--line); border-radius:14px; padding:18px 22px; font-size:16px; line-height:1.55; }
 </style>
 </head>
@@ -66,11 +68,13 @@
 
 <div class="card">
 <h2>Outlook / Hotmail</h2>
-<h3>En la web (outlook.com)</h3>
+<h3>En la web (outlook.com) y en el nuevo Outlook</h3>
 <ol>
-<li>Entrá a la carpeta <b>Correo no deseado</b>.</li>
-<li>Seleccioná nuestro mail y tocá <b>«No es correo no deseado»</b>, arriba. El mail pasa a la bandeja de entrada y se habilitan los adjuntos.</li>
-<li>Para que no vuelva a pasar: <b>Configuración</b> (engranaje) → <b>Correo</b> → <b>Correo no deseado</b> → <b>Remitentes y dominios seguros</b> → <b>Agregar</b>: <code>tmestudio.com.ar</code> → <b>Guardar</b>.</li>
+<li>Entrá a la carpeta <b>Correo no deseado</b> y abrí nuestro mail. Arriba vas a ver el aviso de que se identificó como no deseado y que los adjuntos están bloqueados. Tocá <b>«No es un correo no deseado»</b>.
+<img class="shot" src="/assets/img/correo/outlook-1.png" width="1057" height="204" alt="Aviso de Outlook con el botón «No es un correo no deseado» marcado"></li>
+<li>Dejá tildado <b>«No enviar nunca mensajes futuros de reportes@tmestudio.com.ar a la carpeta Correo no deseado»</b> y tocá <b>Aceptar</b>.
+<img class="shot" src="/assets/img/correo/outlook-2.png" width="602" height="160" alt="Ventana «Informar de que no es correo no deseado» con la casilla tildada y el botón Aceptar marcados"></li>
+<li>Listo: el mail pasa a la bandeja de entrada, se habilita el PDF adjunto y los próximos mails ya no van a ir a correo no deseado.</li>
 </ol>
 <h3>En el programa Outlook (Windows)</h3>
 <ol>
