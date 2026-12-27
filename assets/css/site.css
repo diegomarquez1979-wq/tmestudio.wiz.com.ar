@@ -264,3 +264,9 @@ a.card-dash:hover { color: #fff; border-color: var(--blue); }
 .join .wa-form { box-shadow: none; border: 0; color: var(--text); }
 .chips-dark { color: var(--on-dark); }
 @media (max-width: 640px) { .join { padding: 28px 20px; } }
+
+/* ---- Formulario de presupuesto en el encabezado ---- */
+.hero-form { flex: 1 1 360px; max-width: 440px; }
+.hero-form h2 { scroll-margin-top: 90px; }
+.join-cta { flex: 1 1 260px; display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
+.join-cta .btn { justify-content: center; }
