@@ -2,9 +2,24 @@
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
 
-# Mientras está en preparación: pedir a los buscadores que no indexen
-<IfModule mod_headers.c>
-  Header set X-Robots-Tag "noindex, nofollow"
+# Dominios y direcciones viejas (con mod_rewrite y por dominio, para no afectar a los subdominios que viven en subcarpetas)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # El dashboard estaba en tmestudio.wiz.com.ar: todo va al portal de clientes, con la misma ruta (308 conserva los POST)
+  RewriteCond %{HTTP_HOST} ^(www\.)?tmestudio\.wiz\.com\.ar$ [NC]
+  RewriteRule ^(.*)$ https://clientes.tmestudio.com.ar/$1 [R=308,L]
+  # Archivos .php que quedaron del dashboard en la raíz: también al portal
+  RewriteCond %{HTTP_HOST} ^(www\.)?tmestudio\.com\.ar$ [NC]
+  RewriteRule ^(.+\.php)$ https://clientes.tmestudio.com.ar/$1 [R=308,L]
+  # www y http → https://tmestudio.com.ar
+  RewriteCond %{HTTP_HOST} ^www\.tmestudio\.com\.ar$ [NC]
+  RewriteRule ^(.*)$ https://tmestudio.com.ar/$1 [R=301,L]
+  RewriteCond %{HTTP_HOST} ^tmestudio\.com\.ar$ [NC]
+  RewriteCond %{HTTPS} !=on
+  RewriteRule ^(.*)$ https://tmestudio.com.ar/$1 [R=301,L]
+  # Societa tiene su propio sitio
+  RewriteCond %{HTTP_HOST} ^tmestudio\.com\.ar$ [NC]
+  RewriteRule ^societa(/.*)?$ https://societa.tmestudio.com.ar/ [R=301,L]
 </IfModule>
 
 # Cache de recursos estáticos
@@ -13,8 +28,6 @@ ErrorDocument 404 /404.html
   ExpiresByType text/css "access plus 1 hour"
   ExpiresByType image/svg+xml "access plus 1 day"
 </IfModule>
-
-# La redirección a HTTPS se activa desde cPanel: Dominios → "Forzar redireccionamiento HTTPS".
 
 # Ocultar archivos internos de Git y del repositorio
 RedirectMatch 404 /\.git
@@ -31,4 +44,4 @@ RedirectMatch 301 ^/servicios(/.*)?$ /
 </IfModule>
 
 # El acceso de clientes es el TM Dashboard
-RedirectMatch 302 ^/acceso(/.*)?$ https://tmestudio.wiz.com.ar/
+RedirectMatch 302 ^/acceso(/.*)?$ https://clientes.tmestudio.com.ar/

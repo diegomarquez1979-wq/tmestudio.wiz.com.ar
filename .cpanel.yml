@@ -1,5 +1,7 @@
 ---
+# Sitio del estudio: dominio principal tmestudio.com.ar (raíz de public_html).
+# Dentro de public_html también están las carpetas de clientes.tmestudio.com.ar y societa.tmestudio.com.ar: acá sólo se copian los archivos del sitio.
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/tmestudi/public_html/hq.tmestudio.wiz.com.ar/
-    - /bin/cp -R index.html 404.html robots.txt .htaccess assets societa $DEPLOYPATH
+    - export DEPLOYPATH=/home/tmestudi/public_html/
+    - /bin/cp -R index.html 404.html robots.txt .htaccess assets $DEPLOYPATH

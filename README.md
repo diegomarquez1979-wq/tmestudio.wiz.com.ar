@@ -4,15 +4,16 @@ Sitio estático (HTML + CSS, sin compilación) con:
 
 - `/` – Home del estudio con sus servicios
 - `/servicios/<area>/` – Detalle de Contabilidad, Impuestos, Sueldos, TM Dashboard y Asesoramiento
-- `/societa/` – Societa, el servicio de constitución de sociedades
-- `/acceso/` – Acceso clientes a TM Dashboard (por ahora "Próximamente")
+- `/societa/` – redirige a https://societa.tmestudio.com.ar (sitio propio)
+- `/acceso/` – redirige al portal de clientes (https://clientes.tmestudio.com.ar)
 - `404.html` – Página de error
 
-Entorno de prueba: **hq.tmestudio.wiz.com.ar**
+Publicado en **https://tmestudio.com.ar** (dominio principal de la cuenta). Antes estaba en prueba en hq.tmestudio.wiz.com.ar.
 
 ## Publicar en cPanel (con Git)
 
-El repo se clona en una carpeta privada y `.cpanel.yml` copia el sitio a la carpeta del subdominio.
+El repo se clona en una carpeta privada y `.cpanel.yml` copia el sitio a la raíz de `public_html` (dominio principal tmestudio.com.ar).
+Dentro de `public_html` también están las carpetas de los subdominios `clientes.tmestudio.com.ar` (dashboard) y `societa.tmestudio.com.ar`: el deploy sólo copia los archivos de este sitio y no las toca.
 
 **Primera vez**
 1. cPanel → **Git Version Control** → **Crear** → activar *Clonar un repositorio*.
@@ -23,7 +24,12 @@ El repo se clona en una carpeta privada y `.cpanel.yml` copia el sitio a la carp
 **Cada actualización**
 Administrar → Extraer o implementar → **Actualizar desde remoto** y luego **Implementar confirmación HEAD**.
 
-La carpeta de destino está definida en `.cpanel.yml`. Al pasar al dominio definitivo, cambiar ahí `DEPLOYPATH`.
+## Redirecciones (en `.htaccess`)
+
+- `tmestudio.wiz.com.ar/…` (donde estaba el dashboard) → `https://clientes.tmestudio.com.ar/…`, misma ruta.
+- Archivos `.php` en `tmestudio.com.ar` (restos del dashboard) → portal de clientes.
+- `www` y `http` → `https://tmestudio.com.ar`.
+- `/societa/` → `https://societa.tmestudio.com.ar/`; `/acceso/` → portal de clientes.
 
 ## Datos pendientes de completar
 
@@ -32,14 +38,6 @@ Buscá estos textos en los archivos y reemplazalos:
 - `549XXXXXXXXXX` → número de WhatsApp del estudio (formato internacional, sin + ni espacios)
 - `[DIRECCIÓN]`, `[TELÉFONO]`, `[MAIL]`
 - `[AÑOS]` → años de trayectoria del estudio
-
-## Al pasar al dominio definitivo
-
-El sitio está marcado para que Google **no** lo indexe mientras está en prueba. Al mudarlo:
-
-1. En `robots.txt`, reemplazá `Disallow: /` por `Allow: /`.
-2. En `.htaccess`, borrá el bloque `<IfModule mod_headers.c>` con `X-Robots-Tag`.
-3. En todos los `.html`, borrá la línea `<meta name="robots" content="noindex, nofollow">`.
 
 ## Tasas oficiales (Societa)
 
