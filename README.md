@@ -31,13 +31,10 @@ Administrar → Extraer o implementar → **Actualizar desde remoto** y luego **
 - `www` y `http` → `https://tmestudio.com.ar`.
 - `/societa/` → `https://societa.tmestudio.com.ar/`; `/acceso/` → portal de clientes.
 
-## Datos pendientes de completar
+## Datos de contacto
 
-Buscá estos textos en los archivos y reemplazalos:
-
-- `549XXXXXXXXXX` → número de WhatsApp del estudio (formato internacional, sin + ni espacios)
-- `[DIRECCIÓN]`, `[TELÉFONO]`, `[MAIL]`
-- `[AÑOS]` → años de trayectoria del estudio
+WhatsApp principal (botones y formulario): 5491173577436. Segundo WhatsApp: 5491126691884.
+Dirección, mail y horario están en el pie de `index.html` y en `404.html`. Pendiente: `[AÑOS]` en `societa/index.html` (ya no se publica: Societa tiene su propio sitio).
 
 ## Tasas oficiales (Societa)
 
